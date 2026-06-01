@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KidsLearningApp.MainPage"
+             NavigationPage.HasNavigationBar="False">
+
+
+    <Grid ColumnDefinitions="*,*" RowDefinitions="1*,3*,3*,3*"
+          RowSpacing="10" ColumnSpacing="10" Margin="20">
+
+        <Label Text="Kids Learning App"
+                Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+                HorizontalOptions="Center" FontSize="24" FontAttributes="Bold"/>
+
+        <Border Grid.Column="0" Grid.Row="1" 
+                StrokeShape="RoundRectangle 30" Padding="10">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="10">
+                <ImageButton HeightRequest="150" Source="numbers.png" Aspect="AspectFit" 
+                             Clicked="ImageButton_Clicked" CommandParameter="Letters"/>
+                <Label Text="Numbers" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border Grid.Column="1" Grid.Row="1" 
+                StrokeShape="RoundRectangle 30" Padding="10">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="10">
+                <ImageButton HeightRequest="150" Source="abc.png" Aspect="AspectFit"
+                                                          Clicked="ImageButton_Clicked" CommandParameter="Letters"/>
+                <Label Text="Letters" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border Grid.Column="0" Grid.Row="2" 
+                StrokeShape="RoundRectangle 30" Padding="10">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="10">
+                <ImageButton HeightRequest="150" Source="shapes.png" Aspect="AspectFit"
+                                                          Clicked="ImageButton_Clicked" CommandParameter="Shapes"/>
+                <Label Text="Shapes" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border Grid.Column="1" Grid.Row="2" 
+                StrokeShape="RoundRectangle 30" Padding="10">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="10">
+                <ImageButton HeightRequest="150" Source="color.png" Aspect="AspectFit"
+                                                          Clicked="ImageButton_Clicked" CommandParameter="Colors"/>
+
+                <Label Text="Colors" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border Grid.Column="0" Grid.Row="3" 
+                StrokeShape="RoundRectangle 30" Padding="10">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="10">
+                <ImageButton HeightRequest="150" Source="fruits.png" Aspect="AspectFit"
+                                                          Clicked="ImageButton_Clicked" CommandParameter="Fruits"/>
+
+                <Label Text="Fruits" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border Grid.Column="1" Grid.Row="3" 
+                StrokeShape="RoundRectangle 30" Padding="10">
+            <VerticalStackLayout VerticalOptions="Center" Spacing="10">
+                <ImageButton HeightRequest="150" Source="animal.png" Aspect="AspectFit"
+                                                          Clicked="ImageButton_Clicked" CommandParameter="Animals"/>
+
+                <Label Text="Animals" HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+
+</ContentPage>
